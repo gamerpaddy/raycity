@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>raycity</title>
+<style>
+html,body{margin:0;height:100%;background:#0d1117;overflow:hidden;color:#d7dde5;font:15px/1.5 system-ui,sans-serif}
+canvas{display:block;width:100vw;height:100vh;outline:none}
+#over{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:.4em;padding:2em;text-align:center;background:#0d1117}
+#over[hidden]{display:none}
+h1{margin:0;font-size:2rem;font-weight:600}
+#state{max-width:46rem;color:#9aa6b4;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<canvas id="view" tabindex="0"></canvas>
+<div id="over"><h1>raycity</h1><div id="state" role="status">Getting the graphics ready. This takes up to a minute on the first visit and a few seconds later on.</div></div>
+<script type="module" src="page.js"></script>
+</html>
